@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Madya Enterprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Madya Enterprise logo" onerror="this.style.display='none'">
+      <span class="brand-fallback"><strong>MADYA</strong><small>ENTERPRISE</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="tenders.html">Tenders</a>
+      <a href="projects.html">Projects</a>
+      <a href="partnerships.html">Partnerships</a>
+      <a class="nav-contact" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow light">Start a conversation</span>
+    <h1>Contact Us</h1>
+    <p>Tell us about your business requirement, project or opportunity.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h2>How can we help?</h2>
+
+      <p>Use the enquiry form to tell us what you are looking for. Please include enough detail for us to understand your request.</p>
+
+      <div class="contact-note">
+        <strong>Business enquiries</strong>
+        <p>For quotations, tenders, procurement, supplier introductions and general enquiries, use the form.</p>
+      </div>
+
+      <div class="notice">
+        Before publishing, add your official business email address, telephone number and business address here.
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+      <label>
+        Full Name
+        <input name="name" type="text" placeholder="Your full name" required>
+      </label>
+
+      <label>
+        Business Email
+        <input name="email" type="email" placeholder="name@company.co.za" required>
+      </label>
+
+      <label>
+        Phone Number
+        <input name="phone" type="tel" placeholder="Your contact number">
+      </label>
+
+      <label>
+        Enquiry Type
+        <select name="type">
+          <option>General enquiry</option>
+          <option>Request a quotation</option>
+          <option>Tender or procurement enquiry</option>
+          <option>Supplier partnership</option>
+          <option>Project enquiry</option>
+          <option>ICT services</option>
+        </select>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+      </label>
+
+      <button class="btn btn-teal" type="submit">
+        Prepare Enquiry
+      </button>
+
+      <p class="form-help">
+        This form currently prepares an email using your device's email application. Configure a form service or server endpoint before launch to receive enquiries online.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="footer-brand" href="index.html">MADYA ENTERPRISE</a>
+      <p>Solutions Beyond Expectations.</p>
+      <p class="muted-light">A diversified South African business solutions company.</p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="about.html">About us</a>
+      <a href="services.html">Our services</a>
+      <a href="tenders.html">Tenders & procurement</a>
+    </div>
+
+    <div>
+      <h3>Get in touch</h3>
+      <a href="contact.html">Request a quotation</a>
+      <a href="partnerships.html">Become a partner</a>
+    </div>
+  </div>
+
+  <div class="copyright">
+    © <span data-year></span> Madya Enterprise. All rights reserved.
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
